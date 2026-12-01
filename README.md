@@ -1,10 +1,9 @@
-<!-- Header banner -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Md%20Emran%20Hossain&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Code.%20Learn.%20Build.&descAlignY=58&descSize=20" alt="Md Emran Hossain banner" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+from+Dhaka;Building+free+Bangla+tools+for+everyone;Open-source+enthusiast;Always+learning%2C+always+shipping" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=AI-Assisted+Developer+from+Dhaka;Turning+ideas+into+working+products;Building+free+Bangla+tools+for+everyone;Always+learning%2C+always+shipping" alt="Typing animation" />
 </a>
 
 <p>
@@ -19,20 +18,38 @@
 
 ## 👋 About Me
 
-I'm **Emran**, a developer based in **Dhaka, Bangladesh** 🇧🇩. I enjoy turning ideas into clean, fast and useful web products, from everyday utilities for Bangla speakers to automation tools that make a developer's day easier.
+**Hi, I'm Emran, an AI-assisted developer from Dhaka** 🇧🇩
+
+I'm not a traditional full-stack engineer. I understand the basics of code, plan my ideas carefully, and work with AI tools like Claude, ChatGPT and Gemini to design, build and ship real projects. My focus is on the idea, the product and the problem it solves, while AI helps with the heavy lifting.
 
 - 🔭 Currently building: **[Auto-Pilot](https://github.com/Emran-Hossain26/Auto-Pilot---Automation-tools)**, a local bridge between browser AI tabs and desktop coding agents
 - 🛠️ Maintaining: **[Likhontools](https://github.com/Emran-Hossain26/Likhontools_Published)**, free Bangla typing, converters, PDF tools and calculators
-- 🌱 Learning: deeper TypeScript, system design and developer tooling
-- 🤝 Open to collaboration on open-source and useful side projects
+- 🌱 Learning: how code really works, so I can direct AI better
+- 🤝 Open to collaboration on useful side projects
 
 ---
 
-## 🧰 Tech Stack
+## ⚙️ How I Work
+
+| Step | What I do |
+| :--- | :--- |
+| 💡 **Plan** | Define clearly what I want to build and why |
+| 🤖 **Build with AI** | Give AI clear direction and let it write the code |
+| 🧪 **Test & Ship** | Run it myself, catch bugs, fix them and publish |
+
+---
+
+## 🧰 Tools I Use
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,nodejs,react,nextjs,tailwind,html,css,git,github,vercel,vscode&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,git,github,vercel,vscode&theme=dark" alt="Tools" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Claude-d97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/ChatGPT-10a37f?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+<img src="https://img.shields.io/badge/Gemini-4285f4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
 
 </div>
 
@@ -73,16 +90,11 @@ My personal portfolio site, live at **[emranhossain-it.vercel.app](https://emran
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Streak
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Emran-Hossain26&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emran-Hossain26&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Emran-Hossain26&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Emran-Hossain26&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
 
 </div>
 
@@ -96,8 +108,6 @@ My personal portfolio site, live at **[emranhossain-it.vercel.app](https://emran
 <a href="mailto:it.agamirsomoy2@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Say hello" /></a>
 
 <br/><br/>
-
-*“Make it work, make it right, make it fast.”*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="Footer" />
 
