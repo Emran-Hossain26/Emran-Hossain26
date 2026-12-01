@@ -29,32 +29,6 @@ I'm not a traditional full-stack engineer. I understand the basics of code, plan
 
 ---
 
-## ⚙️ How I Work
-
-| Step | What I do |
-| :--- | :--- |
-| 💡 **Plan** | Define clearly what I want to build and why |
-| 🤖 **Build with AI** | Give AI clear direction and let it write the code |
-| 🧪 **Test & Ship** | Run it myself, catch bugs, fix them and publish |
-
----
-
-## 🧰 Tools I Use
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,html,css,git,github,vercel,vscode&theme=dark" alt="Tools" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Claude-d97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-<img src="https://img.shields.io/badge/ChatGPT-10a37f?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-<img src="https://img.shields.io/badge/Gemini-4285f4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-
-</div>
-
----
-
 ## 🚀 Featured Projects
 
 <table>
@@ -106,6 +80,32 @@ My personal portfolio site, live at **[emranhossain-it.vercel.app](https://emran
 
 <a href="https://emranhossain-it.vercel.app/"><img src="https://img.shields.io/badge/Visit%20my%20portfolio-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit my portfolio" /></a>
 <a href="mailto:it.agamirsomoy2@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Say hello" /></a>
+
+</div>
+
+---
+
+## ⚙️ How I Work
+
+| Step | What I do |
+| :--- | :--- |
+| 💡 **Plan** | Define clearly what I want to build and why |
+| 🤖 **Build with AI** | Give AI clear direction and let it write the code |
+| 🧪 **Test & Ship** | Run it myself, catch bugs, fix them and publish |
+
+---
+
+## 🧰 Tools I Use
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,git,github,vercel,vscode&theme=dark" alt="Tools" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Claude-d97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/ChatGPT-10a37f?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+<img src="https://img.shields.io/badge/Gemini-4285f4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
 
 <br/><br/>
 
