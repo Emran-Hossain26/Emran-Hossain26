@@ -14,6 +14,12 @@
 
 </div>
 
+## Content license
+
+Original written content in this profile repository is licensed under
+CC BY-NC-ND 4.0; see [LICENSE](LICENSE). Third-party graphics and externally
+hosted widgets are excluded.
+
 ---
 
 ## About Me
